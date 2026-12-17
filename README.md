@@ -41,6 +41,7 @@ Generate the audio yourself and keep the files. Check each store's AI narration 
 
 - ⭐ [ElevenLabs Studio](https://elevenlabs.io/audiobooks) - Long-form AI narration editor that imports EPUB, PDF, DOCX, or text, supports multiple voices per book and pronunciation control, and can export for Spotify.
 - [Descript](https://www.descript.com/) - Edit audio by editing the transcript, with AI voices for fixing lines in a recorded narration.
+- [Magic Hour](https://magichour.ai/products/ai-voice-generator) - Browser-based AI voice generator and text-to-speech tool for creating voiceovers and narration audio files.
 - [Murf](https://murf.ai/) - AI voice generator and text-to-speech studio with many voices and languages.
 - [Narration Box](https://narrationbox.com/) - AI voice studio with an audiobook creator, voice cloning, and free tools such as an ACX compliance checker.
 - [Speechify Studio](https://speechify.com/studio/) - AI voice studio for voiceovers and long-form narration.
