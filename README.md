@@ -87,6 +87,7 @@ For narrating your own book or polishing AI output to store specs.
 - [Hindenburg](https://www.hindenburg.com/) - Audio editor built for spoken-word storytelling, podcasts, and audiobooks.
 - [iZotope RX](https://www.izotope.com/en/products/rx.html) - Professional audio repair suite for noise, clicks, and mouth sounds.
 - [REAPER](https://www.reaper.fm/) - Affordable digital audio workstation widely used by audiobook narrators.
+- [SpokesX Audio Loudness & LUFS Calculator](https://www.spokesx.com/tools/video-audio-loudness-lufs-calculator) - Free browser calculator for spoken-word loudness (LUFS), true-peak headroom, voice-over-background separation, and two-pass FFmpeg loudnorm commands with no file upload.
 
 ## Packaging, Tagging, and Listening
 
