@@ -42,6 +42,7 @@ Generate the audio yourself and keep the files. Check each store's AI narration 
 - ⭐ [ElevenLabs Studio](https://elevenlabs.io/audiobooks) - Long-form AI narration editor that imports EPUB, PDF, DOCX, or text, supports multiple voices per book and pronunciation control, and can export for Spotify.
 - [Descript](https://www.descript.com/) - Edit audio by editing the transcript, with AI voices for fixing lines in a recorded narration.
 - [Fish Audio MCP](https://github.com/AceDataCloud/FishMCP) - Metered text-to-speech for generating narration from prepared chapter segments and retrieving audio by task ID.
+- [MartLLM](https://martllm.com/docs/media) - Text-to-speech API and MCP server with ElevenLabs, Gemini, MiniMax, Qwen and other voice models under one prepaid key, billed per 1,000 characters, with a free price quote before each request.
 - [Murf](https://murf.ai/) - AI voice generator and text-to-speech studio with many voices and languages.
 - [Narration Box](https://narrationbox.com/) - AI voice studio with an audiobook creator, voice cloning, and free tools such as an ACX compliance checker.
 - [Speechify Studio](https://speechify.com/studio/) - AI voice studio for voiceovers and long-form narration.
