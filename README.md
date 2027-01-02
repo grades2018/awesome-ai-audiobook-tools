@@ -97,6 +97,7 @@ Turn chapter files into a single audiobook, fix metadata, and listen to the resu
 - ⭐ [m4b-tool](https://github.com/sandreas/m4b-tool) - Command-line tool to merge, split, and chapterize audiobook files into M4B.
 - [Audiobook Builder](https://www.splasm.com/audiobookbuilder/) - Mac app that joins audio files into chaptered audiobooks for Apple devices.
 - [Audiobookshelf](https://github.com/advplyr/audiobookshelf) - Self-hosted audiobook server and apps, useful for proof-listening on your phone.
+- [BookMend](https://github.com/gvdb-dev/bookmend) - Free, open-source macOS command-line tool that finds and mends faults in M4B, M4A and MP3 audiobooks, such as damaged sound, a wrong length or broken chapters.
 - [tone](https://github.com/sandreas/tone) - Single-binary audio tagger and metadata editor for M4B, MP3, and more.
 
 ## Rules and Guides
